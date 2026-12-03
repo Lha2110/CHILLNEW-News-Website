@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHILLNEW - News Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+    <div class="logo">
+        <a href="index.html">CHILLNEW<span>.</span></a>
+        <p>News. Ideas. Perspectives.</p>
+    </div>
+
+    <div class="header-actions">
+        <a href="#" class="header-link">PHOTO</a>
+        <a href="#" class="header-link">SIGN UP</a>
+        <button class="search-toggle" id="searchToggle" aria-label="Open search">
+            🔍
+        </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            🌙
+        </button>
+        <div class="font-controls">
+            <button id="fontDecrease" aria-label="Decrease font size">A−</button>
+            <button id="fontIncrease" aria-label="Increase font size">A+</button>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            ☰
+        </button>
+    </div>
+    </header>
+    <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Tìm kiếm tin tức...">
+        <button id="searchButton">Tìm kiếm
+            
+        </button>
+    </div>
+
+<div class="menu-panel" id="menuPanel">
+    <h3>KHÁM PHÁ CHILLNEW</h3>
+
+    <a href="#">Trang chủ</a>
+    <a href="#">Thời sự</a>
+    <a href="#">Thế giới</a>
+    <a href="#">Công nghệ</a>
+    <a href="#">Giải trí</a>
+    <a href="#">Thể thao</a>
+    <a href="#">Đời sống</a>
+
+    <div class="menu-divider"></div>
+
+    <a href="#">Về chúng tôi</a>
+    <a href="#">Liên hệ</a>
+</div>
+
+    <nav class="category-nav">
+    <a href="#" class="active">TRANG CHỦ</a>
+    <a href="#">THỜI SỰ</a>
+    <a href="#">THẾ GIỚI</a>
+    <a href="#">CÔNG NGHỆ</a>
+    <a href="#">GIẢI TRÍ</a>
+    <a href="#">THỂ THAO</a>
+    <a href="#">ĐỜI SỐNG</a>
+    </nav>
+
+    <main class="news-container">
+
+    <section class="main-news">
+
+        <h1>CHILLNEW - Tin tức mới nhất</h1>
+
+        <h2 class="section-title">TIN NỔI BẬT <span>●</span></h2>
+
+        <div class="news-grid">
+
+            <article class="news-card">
+                <div class="news-image">
+                    <img src="images/news1.jpg" alt="Tin tức nổi bật số 1">
+                </div>
+                <div class="news-content">
+                    <span class="news-category">THỜI SỰ</span>
+                    <h3>Những sự kiện đáng chú ý trong ngày hôm nay</h3>
+                    <p>Cập nhật những thông tin mới nhất và đáng quan tâm.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image">
+                    <img src="images/news2.jpg" alt="Tin tức nổi bật số 2">
+                </div>
+                <div class="news-content">
+                    <span class="news-category">CÔNG NGHỆ</span>
+                    <h3>Công nghệ mới đang thay đổi cuộc sống như thế nào?</h3>
+                    <p>Khám phá những xu hướng công nghệ mới.</p>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image">
+                    <img src="images/news3.jpg" alt="Tin tức nổi bật số 3">
+                </div>
+                <div class="news-content">
+                    <span class="news-category">THẾ GIỚI</span>
+                    <h3>Những câu chuyện nổi bật trên thế giới</h3>
+                    <p>Cùng nhìn lại các diễn biến đáng chú ý.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <aside class="side-news">
+        <h2 class="section-title">TIN MỚI <span>●</span></h2>
+
+        <article class="side-news-card">
+            <img src="images/news4.jpg" alt="Hình ảnh tin tức phụ">
+            <div>
+                <span class="news-category">ĐỜI SỐNG</span>
+                <h3>Những thông tin thú vị bạn không nên bỏ lỡ</h3>
+            </div>
+        </article>
+
+    </aside>
+
+    </main>
+
+    <footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>CHILLNEW<span>.</span></h2>
+            <p>News. Ideas. Perspectives.</p>
+            <p>Cập nhật tin tức theo cách của bạn.</p>
+        </div>
+
+        <div class="footer-info">
+            <h3>VỀ CHÚNG TÔI</h3>
+            <a href="#">Giới thiệu</a>
+            <a href="#">Đội ngũ biên tập</a>
+            <a href="#">Điều khoản sử dụng</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>LIÊN HỆ</h3>
+            <p>Email: contact@chillnew.com</p>
+            <p>Địa chỉ: Ho Chi Minh City, Vietnam</p>
+            <p>Điện thoại: 0123 456 789</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 CHILLNEW. All rights reserved.</p>
+    </div>
+
+    </footer>
+        <script src="./js/script.js"></script>
+</body>
+</html>
